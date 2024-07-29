@@ -4,8 +4,8 @@ This is the first release of UGUI Tools as a standalone package
 Includes the following tools
 
 * Cursor Manager
-* * CursorManager.cs
-* * CursorManagerWithComponentCheck.cs
+ * CursorManager.cs
+ * CursorManagerWithComponentCheck.cs
 * Draggable
 * * Draggable.cs
 * * DraggableNode.cs
