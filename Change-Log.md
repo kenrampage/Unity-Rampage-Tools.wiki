@@ -1,4 +1,8 @@
-## [1.0.0] - 2024-08-01
+## [1.0.1] - 2024-08-01
+* Cleaned up sample scenes and assets
+* Renamed UGUIToolsDemo sample to AllToolsDemo
+
+## [1.0.0] - 2024-07-29
 This is the first release of UGUI Tools as a standalone package
 
 Includes the following scripts
