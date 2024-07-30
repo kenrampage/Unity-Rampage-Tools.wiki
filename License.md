@@ -1,1 +1,0 @@
-This is the placeholder license page for the UGUI Tools package.
