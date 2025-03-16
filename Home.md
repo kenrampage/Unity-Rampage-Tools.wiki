@@ -1,3 +1,3 @@
-Welcome to the UGUI-Tools wiki!
+Welcome to the Virtual Pointer wiki
 
-This is a placeholder page so I can add documentation if I want
+This is a placeholder page so I can add documentation if needed
